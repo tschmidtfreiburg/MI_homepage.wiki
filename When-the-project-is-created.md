@@ -41,7 +41,9 @@ We wish you every success in setting up your website.
 
 ***
 
-Now a number of steps are in order. I call the project proj in the following. 
+Now a number of steps are in order. I call the project **proj** in the following. 
 
-* A user group with the name "wp-proj" is assigned for this project. The administration of the user group will be transferred to you after the administrative setup. You will receive a confirmation mail from myAccount shortly.
-* 
+* A user group with the name "wp-proj" is assigned for this project. The administration of the user group will be transferred to you after the administrative setup. You will receive a confirmation mail from myAccount.
+* Now you can login into [myaccount.uni-freiburg.de](https://myaccount.uni-freiburg.de/uadmin/login) with your University account.
+* Under accounts -> subaccounts  (Konten -> Unterkonten) you can change the password for the group for your project. In my case: wp-proj -- for your project this will be wp-projectname.  For example, create a random password.
+* Log off, login with wp-proj (the name of the group of your project). Now you can go to accounts -> Unix groups. You found the members of the group "wp-proj". Here you can add all other users with the unix account. Please give me access to the group by adding my account as well. 
